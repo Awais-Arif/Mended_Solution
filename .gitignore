@@ -1,0 +1,49 @@
+# Ignore node and package manager folders
+node_modules/
+packages/
+vendor/
+bower_components/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / distribution folders
+dist/
+build/
+out/
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE and editor folders
+.vscode/
+.idea/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Archives
+*.tgz
+*.gz
+
+# Misc
+*.swp
+*.swo
+*.tmp
+
+# End of file
